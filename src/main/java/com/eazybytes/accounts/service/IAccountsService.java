@@ -1,0 +1,12 @@
+package com.eazybytes.accounts.service;
+
+import com.eazybytes.accounts.dto.CustomerDto;
+
+public interface IAccountsService {
+
+    public void createAccount(CustomerDto customerDto);
+
+    public CustomerDto fetchAccount(String mobileNumber);
+
+    public void updateAccount(CustomerDto customerDto);
+}
